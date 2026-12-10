@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "botboost",
+  "version": "${version}",
+  "name": "BotBoost",
+  "description": "Otimizador para rodar milhares de bots (VexBot) sem lag.",
+  "authors": ["xkamicase"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["me.botboost.BotBoost"] },
+  "mixins": ["botboost.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
